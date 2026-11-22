@@ -634,11 +634,15 @@ textarea {
   }
 }
 .project-details__showcase-img {
-  position: absolute;
-  margin: auto;
+  /*position: absolute;*/
+  display:block;
+  margin: 0 auto;
+  width: 70rem;
+  max-width: 100%;
+  height:auto;
+  /*height: 50rem;*/
   top: 50%;
   left: 50%;
-  transform: translate(-50%, -50%);
 }
 @media only screen and (max-width: 37.5em) {
   .project-details__content-title {
@@ -649,7 +653,7 @@ textarea {
   position: absolute;
   margin: auto;
   width: 40rem;
-  height: 50rem;;
+  height: 50rem;
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);

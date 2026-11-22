@@ -56,8 +56,12 @@
   }
 
   &__showcase-img-cont {
-    width: 100%;
+    width: 50%;
     margin-bottom: 6rem;
+  }
+  &__showcase-img-cont-img {
+    width:50%;
+    height: 50%;
   }
   
   &__showcase-vid {  
