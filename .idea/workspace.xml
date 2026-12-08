@@ -10,7 +10,9 @@
     <configurations />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3bf93532-6644-42dc-bf95-246cd96fc2fe" name="Changes" comment="" />
+    <list default="true" id="3bf93532-6644-42dc-bf95-246cd96fc2fe" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -18,6 +20,65 @@
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000002089990905" />
+      <entry key="MS500" value="1.0461348251775886" />
+      <entry key="S2" value="1.4634546242479367" />
+      <entry key="S5" value="1.7351955808791175" />
+      <entry key="S10" value="1.857435467472111" />
+      <entry key="S30" value="1.9500223327980244" />
+      <entry key="S60" value="1.9746908908972243" />
+      <entry key="M2" value="1.9872643470202012" />
+      <entry key="M5" value="1.9948861418770178" />
+      <entry key="M10" value="1.9974397936101296" />
+      <entry key="M15" value="1.9982924666149464" />
+      <entry key="M30" value="1.9991458685371954" />
+      <entry key="H1" value="1.999572843037062" />
+      <entry key="H2" value="1.9997863987057745" />
+      <entry key="H4" value="1.999893193649089" />
+      <entry key="D1" value="1.999982198149269" />
+      <entry key="W1" value="1.9999974568590644" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.7737825160287527" />
+      <entry key="MS500" value="0.9786369030209907" />
+      <entry key="S2" value="1.3986262231666264" />
+      <entry key="S5" value="1.69584188764214" />
+      <entry key="S10" value="1.8346710131516435" />
+      <entry key="S30" value="1.9416468839013736" />
+      <entry key="S60" value="1.9703977636224759" />
+      <entry key="M2" value="1.9850908812760917" />
+      <entry key="M5" value="1.994010227312968" />
+      <entry key="M10" value="1.9970007422537535" />
+      <entry key="M15" value="1.9979995221346083" />
+      <entry key="M30" value="1.9989992743966967" />
+      <entry key="H1" value="1.9994995154706605" />
+      <entry key="H2" value="1.9997497272959004" />
+      <entry key="H4" value="1.9998748560371542" />
+      <entry key="D1" value="1.9999791416157242" />
+      <entry key="W1" value="1.9999970202049278" />
+    </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 1,
@@ -39,6 +100,7 @@
     "cidr.known.project.marker": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "git-widget-placeholder": "main",
+    "last_opened_file_path": "/home/ferrous/Documents/ClassRecordings/scripts/ExamScheduling.py",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
